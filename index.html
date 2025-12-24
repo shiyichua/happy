@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>生日快乐</title>
+    <link rel="stylesheet" href="index.css" type="text/css">
+</head>
+<script>
+
+    function userPwd() {
+
+        const username = document.getElementById('userName').value;
+        const password = document.getElementById('password').value;
+
+
+
+        if (username=="坨坨" && password == "20010101"){
+            alert("姓名生日正确，登录成功！");
+            window.location.href="happy.html";
+
+        }else if (username.trim() == '' || password.trim() == ''){
+            alert("名字或生日不能为空");
+        }else{
+            alert("姓名或生日错误请重新输入！");
+        }
+    }
+</script>
+<body>
+<div id="daohang">
+    <div id="daozuo">
+        <span>
+            <a class="layui-font-red">Happy Birthday</a>
+        </span>
+        <div id="daoyou">
+        <span class="layui-breadcrumb" lay-separator="-">
+            <a class="xiaoshengri">生日快乐坨小坨</a>
+        </span>
+        </div>
+    </div>
+</div>
+<div id="zhuti">
+    <!--<div id="tupian">
+        <img src="/img/2.jpg" alt="">
+    </div>-->
+    <div id="home">
+        <div id="yangshi">
+            <div id="h2">
+                <h2>生日快乐</h2>
+            </div>
+
+            <form id="index" method="post" class="layui-form">
+                <table id="table">
+                    <tr>
+                        <td>
+                            <i class="layui-icon layui-icon-username"></i>
+                            <input type="text" placeholder="请输入你的名字" name="uId" id="userName">
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <i class="layui-icon layui-icon-password"></i>
+                            <input type="password" placeholder="请输入你的生日" name="password" id="password">
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <div id="denglu">
+                                <input type="button" value="登录" id="button" onclick="userPwd()">
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <a href="#" id="zuce">平安喜乐</a>
+                            <a href="#" id="wangji">万事顺遂</a>
+                        </td>
+                    </tr>
+                </table>
+                <div id="tiaokuan">
+                    <a href="#">准备好阅读刷子的 《满满祝福》和 《满满心意》吗？</a>
+                </div>
+            </form>
+        </div>
+    </div>
+
+</div>
+<div id="di">
+        <span class="layui-breadcrumb" lay-separator="-">
+            <a href="#">祝愿坨小坨生日快乐！</a>
+            <a href="#">平安喜乐！</a>
+            <a href="#">在繁花盛开里做最好的自己！</a>
+        </span>
+</div>
+
+</body>
+
+</html>

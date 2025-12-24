@@ -1,0 +1,125 @@
+
+body{
+    /*!*background-image: url("..");*!
+    background-repeat: no-repeat;
+    background-size: 100%;*/
+
+    /*background: linear-gradient(to right, #e2b8f7, #d4bafa, #c7bcfb, #b9befb, #acbff9);
+    cursor: crosshair;
+    perspective: 1000px;
+    transform-style: preserve-3d;
+    font-family: "Pacifico",cursive;*/
+
+    background-image: url("https://mail-activity.nosdn.127.net/b72b5cab-1418-49c3-bc2f-a15ebddda5f1");
+}
+
+#home{
+    /*width: 30%;*/
+    border: 1px solid #b2b2b2;
+    height: 56%;
+    width: 35%;
+    padding: 5px;
+    background-color: white;
+    border-radius: 3%;
+    opacity: 0.8;
+    padding-top: 20px;
+    margin: 0 auto;
+}
+#tiaokuan td a{
+    margin: 10px 0;
+}
+#userName,#password{
+    height: 30px;
+    width: 255px;
+    margin: 10px;
+}
+#h2{
+    width: 255px;
+    margin: 0 auto;
+    text-align: center;
+    margin-top: 8%;
+}
+#table{
+    width: 300px;
+    margin: 0 auto;
+}
+#table tr td{
+    padding-top: 8px;
+}
+#xiugai{
+    text-decoration: none;
+    color: black;
+    line-height: 30px;
+    margin-left: 70px;
+}
+.xiaoshengri{
+    font-size: 20px;
+}
+#denglu{
+    width: 200px;
+    margin: 0 auto;
+}
+#button{
+    border: 1px solid black;
+    width: 200px;
+    height: 38px;
+    background-color: #3370FF;
+    border-radius: 5%;
+    color: white;
+}
+#zuce,#wangji{
+    text-decoration: none;
+    color: black;
+    padding-top: 25px;
+}
+#zuce{
+    float: left;
+}
+#wangji{
+    float: right;
+}
+#daoyou{
+    float: right;
+}
+#daozuo,#daoyou{
+    margin: 20px;
+}
+.layui-font-red{
+    font-size: 35px;
+    font-family: Segoe Print;
+}
+/*#tupian{
+    background-image: url(/img/2.jpg);
+    background-repeat: no-repeat;
+    background-size: 100%;
+    height: 57%;
+    width: 35%;
+}*/
+#tupian img{
+    width: 100%;
+}
+#tupian{
+    float: left;
+    margin: 30px;
+    margin-top: 5%;
+    margin-left: 10%;
+}
+#zhuti{
+    width: 80%;
+    margin: 0 auto;
+}
+#yangshi{
+    margin-top: 10px;
+}
+#tiaokuan{
+    font-size: 13px;
+    text-align: center;
+    margin: 29px;
+}
+
+#di{
+    text-align: center;
+    width: 80%;
+    padding-top: 5%;
+    margin: 0 auto;
+}
